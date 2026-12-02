@@ -115,8 +115,7 @@ plotT.Apply();
 ---
 
 ## 5. Computational Methods
-
-- Numerical integration of motion equations (Runge–Kutta methods)  
+ 
 - Vector-based force modelling  
 - Real-time physics simulation using Unity engine  
 - RF signal-based acceleration modelling  
